@@ -1,0 +1,7 @@
+dataset_BE2/
+embeddings_minilm.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
