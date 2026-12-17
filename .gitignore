@@ -1,5 +1,5 @@
 dataset_BE2/
-embeddings_minilm.pkl
+embeddings_*.pkl
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
