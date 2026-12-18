@@ -10,20 +10,20 @@ Approche creuse (CountVectorizer, TF-IDF), approche dense (`all-MiniLM-L6-v2` su
 
 Résultats sur les 700 requêtes annotées de `valid.tsv` :
 
-| Méthode | Précision@5 | AUC moyenne | AUC globale |
-|---|---|---|---|
-| TF-IDF titre + résumé | 0,6151 | 0,8085 | 0,8011 |
-| LDA 20 thèmes | 0,5251 | 0,8268 | 0,8270 |
-| MiniLM titres | 0,8097 | 0,9595 | 0,9586 |
-| MiniLM titre + résumé | 0,8043 | 0,9556 | 0,9549 |
-| Graphe (lien direct + Adamic-Adar) | 0,9054 | 0,9539 | 0,9554 |
-| Graphe + TF-IDF titre + résumé | 0,9337 | 0,9756 | 0,9746 |
-| MiniLM + voisins (alpha = 0,8) | 0,9306 | 0,9920 | 0,9885 |
-| MiniLM + voisins + graphe (w = 2) | 0,9591 | 0,9950 | 0,9930 |
+| Méthode                        | Précision@5 | AUC moyenne | AUC globale |
+|---------------------------------------|--------|--------|--------|
+| TF-IDF titre + résumé                 | 0,6151 | 0,8085 | 0,8011 |
+| LDA 20 thèmes                         | 0,5251 | 0,8268 | 0,8270 |
+| MiniLM titres                         | 0,8097 | 0,9595 | 0,9586 |
+| MiniLM titre + résumé                 | 0,8043 | 0,9556 | 0,9549 |
+| Graphe (lien direct + Adamic-Adar)    | 0,9054 | 0,9539 | 0,9554 |
+| Graphe + TF-IDF titre + résumé        | 0,9337 | 0,9756 | 0,9746 |
+| MiniLM + voisins (alpha = 0,8)        | 0,9306 | 0,9920 | 0,9885 |
+| MiniLM + voisins + graphe (w = 2)     | 0,9591 | 0,9950 | 0,9930 |
 
 La dernière méthode est celle utilisée pour la soumission (`soumission.csv`, généré par la dernière cellule de la partie 8).
 
-## Choix et points délicats
+## Quelques précisions à propos de nos choix et des points délicats :
 
 - **AUC globale** : en plus de l'AUC moyenne par requête, on calcule l'AUC sur toutes les paires mélangées, comme Kaggle. Il faut donc des scores comparables d'une requête à l'autre.
 - **Requêtes** : elles n'ont que leur titre. C'est pour ça que MiniLM sur les titres fait un peu mieux que sur titre + résumé.
